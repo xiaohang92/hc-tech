@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import NavBar from "@/components/NavBar";
-import WhatsAppWidget from "@/components/WhatsAppWidget";
-import CursorGlow from "@/components/CursorGlow";
+import Frame from "./Frame";
 import { Analytics } from "@vercel/analytics/react";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -144,12 +142,7 @@ export default function RootLayout({
         <a href="#content" className="skip-link">
           Skip to content
         </a>
-        <NavBar />
-        <div id="content" tabIndex={-1} className="pt-[4.25rem] outline-none">
-          {children}
-        </div>
-        <WhatsAppWidget />
-        <CursorGlow />
+        <Frame>{children}</Frame>
         <Analytics />
       </body>
     </html>

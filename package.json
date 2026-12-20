@@ -24,7 +24,8 @@
     "react-player": "^2.16.0",
     "resend": "^3.2.0",
     "sharp": "^0.33.4",
-    "stripe": "^15.8.0"
+    "stripe": "^15.8.0",
+    "three": "^0.160.1"
   },
   "devDependencies": {
     "@types/node": "^20",
